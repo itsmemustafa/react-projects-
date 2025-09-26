@@ -1,0 +1,26 @@
+/* custom fonts */
+@font-face {
+  font-family: sans;
+  src: url("/fonts/PlaypenSansArabic-Medium.ttf");
+  font-weight: 500;
+}
+body {
+  background: #fff0ea
+}
+
+.smooth-transition {
+  transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.fade-in {
+  animation: fadeIn 0.5s;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}

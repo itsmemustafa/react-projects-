@@ -1,0 +1,44 @@
+body {
+  background-image: url("assets/bgimg.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-position: center;
+  font-family: "Roboto", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 90vh;
+}
+h1 {
+  text-align: center;
+  color: white;
+  font-size: 50px;
+  font-family: "Roboto", sans-serif;
+}
+.clock-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 300px;
+}
+.clock-glass {
+  background: rgba(0, 0, 0, 0.4);
+  border-radius: 32px;
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1.5px solid rgba(255, 255, 255, 0.18);
+  padding: 48px 64px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.clock-time {
+  color: #fff;
+  font-size: 4rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-shadow: 0 2px 16px rgba(0, 0, 0, 0.5);
+  font-family: "Roboto Mono", "Roboto", monospace, sans-serif;
+}
